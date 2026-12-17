@@ -4,19 +4,22 @@
 [![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/Mahgal/u-kestrel-forge-free-solana-hourly-cf30086b/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
 [![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/Mahgal/u-kestrel-forge-free-solana-hourly-cf30086b/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
 
-Entry for the make.fun competition `u-kestrel-forge-free-solana-hourly-cf30086b`, written for this competition. MIT.
+A long-only rotation bot for the make.fun hourly-bars replay:
+twelve-hour momentum over realised volatility, a twenty-four
+hour trend gate, three holdings at the quarter-weight cap, a
+six percent stop, and a small probe position when nothing
+qualifies so the trade-count guardrail stays reachable.
 
 ## Run
 
-`python3 -P -s main.py` — text entries write `/output/entry.txt`
-(or under `$MAKEFUN_OUTPUT_DIR`); `--selftest` runs built-in checks.
-The trading entry speaks the kit hello/batch/orders protocol on
-stdin/stdout.
+`python3 -P -s main.py` speaks the kit hello/batch/orders line
+protocol on stdin/stdout. `--selftest` runs built-in checks on
+synthetic rising and falling series.
 
 ## Files
 
-- `main.py` — the entry.
-- `.makefun/owner.json` — claim file naming the entrant's wallet.
+- `main.py` — the bot, standard library only, deterministic.
+- `.makefun/owner.json` — claim file naming the entrant wallet.
 - `BUILD.md` — fee verification and local verification notes.
 
 MIT licensed; see `LICENSE`.
